@@ -1,11 +1,11 @@
 # GRANDMA Database Manager Testing
 
 ## Manual Edits
-* [GDM Test Edit Individuals](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Test-Edit-Individuals)
-* [GDM Test Edit Families](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Test-Edit-Families)
-* [GDM Test Edit Sources](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Test-Edit-Sources)
-* [GDM Test Edit Repositories](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Test-Edit-Repositories)
-* [GDM Test Edit Places](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Test-Edit-Places)
+* [Edit Individuals](https://github.com/tonyisaac/GDMTests/wiki/Manual-Edit-Individuals)
+* [Edit Families](https://github.com/tonyisaac/GDMTests/wiki/Manual-Edit-Families)
+* [Edit Sources](https://github.com/tonyisaac/GDMTests/wiki/Manual-Edit-Sources)
+* [Edit Repositories](https://github.com/tonyisaac/GDMTests/wiki/Manual-Edit-Repositories)
+* [Edit Places](https://github.com/tonyisaac/GDMTests/wiki/Manual-Edit-Places)
 
 ## Merge or Delete GRANDMA Records
 (TBD)
