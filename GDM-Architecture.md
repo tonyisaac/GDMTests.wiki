@@ -2,20 +2,26 @@
 
 ## Searching for an Element
 1. Search field text change event
-  * Individual: SearchForIndividualMatches
-  * Family: SearchForFamilyMatches
+    * Individual: SearchForIndividualMatches
+    * Family: SearchForFamilyMatches
 1. Search for matches
     * Individual - SearchForIndividualMatches
         * Call /ImportGedcom/SearchForIndividual to get match list from database
         * Call TransformIndividualMatches to render match list
-        * Select (simulate click on) first list item to trigger next rendering step
+        * Simulate click on first list item to trigger next rendering step
     * Family - SearchForFamilyMatches
-        * Call /ImportGedcom/SearchForFamily
+        * Call /ImportGedcom/SearchForFamily to get match list from database
+        * Call TransformFamilyMatches to render match list
+        * Simulate click on first list item to trigger next rendering step
 1. Render selected element - event handler
     * Individual - .matchlist-indi
         * Inside EnableSearchListClicks, handle click on .matchlist-indi
         * If edit mode, SelectReferencedElement() to allow choosing new reference
         * If not edit mode, ShowIndividualMatchDetails() to render individual on the stack
+    * Family - .matchlist-fam
+        * Inside EnableSearchListClicks, handle click on .matchlist-fam
+        * If edit mode, SelectReferencedElement() to allow choosing new reference
+        * If not edit mode, ShowFamilyMatchDetails() to render family on the stack
 
 ## Selecting a new reference
 1. Get selected element ID - SelectReferencedElement
