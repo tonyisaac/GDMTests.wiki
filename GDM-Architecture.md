@@ -2,12 +2,15 @@
 
 ## Searching for an Element
 1. Search field text change event
-    * Individual: SearchForIndividualMatches
+  * Individual: SearchForIndividualMatches
+  * Family: SearchForFamilyMatches
 1. Search for matches
     * Individual - SearchForIndividualMatches
         * Call /ImportGedcom/SearchForIndividual to get match list from database
         * Call TransformIndividualMatches to render match list
         * Select (simulate click on) first list item to trigger next rendering step
+    * Family - SearchForFamilyMatches
+        * Call /ImportGedcom/SearchForFamily
 1. Render selected element - event handler
     * Individual - .matchlist-indi
         * Inside EnableSearchListClicks, handle click on .matchlist-indi
