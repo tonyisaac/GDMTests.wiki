@@ -1,7 +1,7 @@
 Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 
 ## Setup
-1. Go to https://mennonitednacore.azurewebsites.net/ImportGedcom
+1. Go to https://www.mennonitedna.org/ImportGedcom
 
 ## Create New
 1. Search for ID 1042154.
