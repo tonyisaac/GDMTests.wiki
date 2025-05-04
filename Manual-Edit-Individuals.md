@@ -1,4 +1,4 @@
-Back to [GDM Tests](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Tests)
+Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 
 ## Setup
 1. Go to https://mennonitednacore.azurewebsites.net/ImportGedcom
