@@ -1,4 +1,4 @@
-# GRANDMA Database Manager Testing Home
+# GRANDMA Database Manager Testing
 
 ## Manual Edits
 * [GDM Test Edit Individuals](https://github.com/tonyisaac/MennoniteDNA/wiki/GDM-Test-Edit-Individuals)
