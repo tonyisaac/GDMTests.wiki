@@ -4,7 +4,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 1. Go to https://mennonitednacore.azurewebsites.net/ImportGedcom
 1. Select Places from the dropdown menu.
 
-## Create New ** not yet working
+## Create New
 1. Search for any place.
 1. Add New Place.
 1. Bein Editing.
