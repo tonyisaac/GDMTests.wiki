@@ -4,7 +4,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 1. Go to https://www.mennonitedna.org/ImportGedcom
 1. Select Repositories from the dropdown menu.
 
-## Create New - not yet working
+## Create New
 1. Search for any repository.
 1. Add New Repository.
 1. Bein Editing.
