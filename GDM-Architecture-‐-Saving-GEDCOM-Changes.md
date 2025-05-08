@@ -1,9 +1,9 @@
 # Saving GEDCOM Changes
 
-## Set Parent Family for an Individual
-1. For old parent reference, remove CHIL from FAM referenced by FAMC
-1. In INDI, update FAMC to reference the new parent family
-1. For new parent reference, add CHIL to FAM referenced by new FAMC value
+## GedcomSetParentFamily - Set Parent Family for an Individual
+1. GedcomRemoveElement(FamElementId, 'CHIL', RefElementId) - For old parent reference, remove CHIL from FAM referenced by FAMC
+1. N/A - In INDI, update FAMC to reference the new parent family
+1. GedcomAddElement(FamElementId, 'CHIL', RefElementId) - For new parent reference, add CHIL to FAM referenced by new FAMC value
 
 ## Set Spouse Family for an Individual
 1. In FAM referenced by old FAMS value, remove HUSB or WIFE reference back to INDI
