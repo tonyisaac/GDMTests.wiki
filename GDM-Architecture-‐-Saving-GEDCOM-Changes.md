@@ -15,10 +15,10 @@
     1. Update HUSB or WIFE value to reference INDI `GedcomSetElement(FamElementId, 'HUSB|WIFE', RefElementId)`
 
 ## Add Child to a Family
-1. GedcomSetParentFamily(IndiElementId, FamElementId)
+1. `GedcomSetParentFamily(IndiElementId, FamElementId)`
 
 ## Remove Child from a Family
-1. GedcomSetParentFamily(IndiElementId, NULL)
+1. `GedcomSetParentFamily(IndiElementId, NULL)`
 
 ## Set Husband for a Family
 1. `GedcomSetSpouseFamily(IndiElementId, FamElementId)`
