@@ -13,3 +13,15 @@
 1. In FAM referenced by new FAMS value
     1. In INDI referenced by old HUSB or WIFE value, remove FAMS reference `GedcomRemoveElement(IndiElementId, 'FAMS', RefElementId)`
     1. Update HUSB or WIFE value to reference INDI `GedcomSetElement(FamElementId, 'HUSB|WIFE', RefElementId)`
+
+## Add Child to a Family
+1. GedcomSetParentFamily(IndiElementId, FamElementId)
+
+## Remove Child from a Family
+1. GedcomSetParentFamily(IndiElementId, NULL)
+
+## Set Husband for a Family
+1. `GedcomSetSpouseFamily(IndiElementId, FamElementId)`
+
+## Set Wife for a Family
+1. `GedcomSetSpouseFamily(IndiElementId, FamElementId)`
