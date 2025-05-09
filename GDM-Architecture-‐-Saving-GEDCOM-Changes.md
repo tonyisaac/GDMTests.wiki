@@ -2,17 +2,25 @@
 
 ## Individual: Set Parent Family
 `GedcomSetParentFamily(IndiElementId, FamElementId)`
-1. For old parent reference, remove CHIL from FAM referenced by FAMC `GedcomRemoveElement(FamElementId, 'CHIL', RefElementId)`
-1. In INDI, update FAMC to reference the new parent family
-1. For new parent reference, add CHIL to FAM referenced by new FAMC value `GedcomAddElement(FamElementId, 'CHIL', RefElementId)`
+1. Remove child from old parent family. `GedcomRemoveElement(FamElementId, 'CHIL', RefElementId)`
+1. Set parent family reference (FAMC) in the individual record.
+1. Add individual as a child to the new parent family. `GedcomAddElement(FamElementId, 'CHIL', RefElementId)`
 
-## Individual: Set Spouse Family
-`GedcomSetSpouseFamily(IndiElementId, FamElementId)`
-1. In FAM referenced by old FAMS value, remove HUSB or WIFE reference back to INDI `GedcomRemoveElement(FamElementId, 'HUSB|WIFE', RefElementId)`
-1. In INDI, update FAMS to reference the new spouse family
-1. In FAM referenced by new FAMS value
-    1. In INDI referenced by old HUSB or WIFE value, remove FAMS reference `GedcomRemoveElement(IndiElementId, 'FAMS', RefElementId)`
-    1. Update HUSB or WIFE value to reference INDI `GedcomSetElement(FamElementId, 'HUSB|WIFE', RefElementId)`
+## Individual: Set Wife Family
+`GedcomSetWifeFamily(IndiElementId, FamElementId)`
+1. Remove spouse (HUSB) from old wife family. `GedcomRemoveElement(FamElementId, 'HUSB', RefElementId)`
+1. Set spouse family reference (FAMS) in the individual record to the new wife family.
+1. In the new wife family:
+    1. Remove spouse family reference (FAMS) from the individual previously referenced as the husband (HUSB). `GedcomRemoveElement(IndiElementId, 'FAMS', RefElementId)`
+    1. Set the husband (HUSB) value to reference the individual `GedcomSetElement(FamElementId, 'HUSB', RefElementId)`
+
+## Individual: Set husband Family
+`GedcomSetHusbandFamily(IndiElementId, FamElementId)`
+1. Remove spouse (WIFE) from old husband family. `GedcomRemoveElement(FamElementId, 'WIFE', RefElementId)`
+1. Set spouse family reference (FAMS) in the individual record to the new husband family.
+1. In the new husband family:
+    1. Remove spouse family reference (FAMS) from the individual previously referenced as the wife (WIFE). `GedcomRemoveElement(IndiElementId, 'FAMS', RefElementId)`
+    1. Set the wife (WIFE) value to reference the individual `GedcomSetElement(FamElementId, 'WIFE', RefElementId)`
 
 ## Family: Add Child
 1. `GedcomSetParentFamily(IndiElementId, FamElementId)`
@@ -21,7 +29,7 @@
 1. `GedcomSetParentFamily(IndiElementId, NULL)`
 
 ## Family: Set Husband
-1. `GedcomSetSpouseFamily(IndiElementId, FamElementId)`
+1. `GedcomSetHusbandFamily(IndiElementId, FamElementId)`
 
 ## Family: Set Wife
-1. `GedcomSetSpouseFamily(IndiElementId, FamElementId)`
+1. `GedcomSetWifeFamily(IndiElementId, FamElementId)`
