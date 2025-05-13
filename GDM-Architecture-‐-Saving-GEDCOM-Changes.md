@@ -23,13 +23,13 @@
     1. Set the wife (WIFE) value to reference the individual `GedcomSetElement(@NewFamElementId, 'WIFE', @IndiElementId)`
 
 ## Family: Add Child
-1. `GedcomSetParentFamily(IndiElementId, FamElementId)`
+1. `GedcomSetParentFamily(@IndiElementId, @FamElementId)`
 
 ## Family: Remove Child
-1. `GedcomSetParentFamily(IndiElementId, NULL)`
+1. `GedcomSetParentFamily(@IndiElementId, NULL)`
 
 ## Family: Set Husband
-1. `GedcomSetHusbandFamily(IndiElementId, FamElementId)`
+1. `GedcomSetHusbandFamily(@IndiElementId, @FamElementId)`
 
 ## Family: Set Wife
-1. `GedcomSetWifeFamily(IndiElementId, FamElementId)`
+1. `GedcomSetWifeFamily(@IndiElementId, @FamElementId)`
