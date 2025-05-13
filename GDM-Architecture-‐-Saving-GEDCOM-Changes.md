@@ -2,9 +2,9 @@
 
 ## Individual: Set Parent Family
 `GedcomSetParentFamily(IndiElementId, FamElementId)`
-1. Remove child from old parent family. `GedcomRemoveElement(FamElementId, 'CHIL', RefElementId)`
+1. Remove child from old parent family. `GedcomRemoveElement(FamElementId, 'CHIL', IndiElementId)`
 1. Set parent family reference (FAMC) in the individual record.
-1. Add individual as a child to the new parent family. `GedcomAddElement(FamElementId, 'CHIL', RefElementId)`
+1. Add individual as a child to the new parent family. `GedcomAddElement(FamElementId, 'CHIL', IndiElementId)`
 
 ## Individual: Set Wife Family
 `GedcomSetWifeFamily(IndiElementId, FamElementId)`
