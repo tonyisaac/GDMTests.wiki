@@ -21,4 +21,10 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 
 ## Add to Parent Family
 
-## Add to Spouse Family
+## Add to Husband Family that Didn't Already Have a Wife
+
+## Add to Husband Family, Replacing a Previous Wife
+
+## Add to Wife Family that Didn't Already Have a Husband
+
+## Add to Wife Family, Replacing a Previous Husband
