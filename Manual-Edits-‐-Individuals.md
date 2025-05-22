@@ -12,14 +12,26 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 1. Confirm all fields were saved.
 1. Confirm that new GM number was created as a User Ref.
 
-## Edit Existing
+## Edit Existing Person
 1. Search for a person
+1. Begin Editing
 1. Change the name
 1. Change the birthplace and date
 1. Save changes
 1. Confirm all changes were saved.
 
-## Add to Parent Family
+## Add Person (with no parents) to Parent Family
+
+## Add Person (with parents) to New Parent Family
+1. Search for a person with parents.
+1. Begin Editing.
+1. Make a note of the current Parent Family.
+1. Click Parents.
+1. Select a new Parent Family.
+1. Save changes.
+1. Confirm all changes were saved.
+1. Confirm that the original Person is added as a Child to the new Parent Family. (Click Parents button.)
+1. Confirm that the original Parent Family no longer includes the original Person as a child.
 
 ## Add to Husband Family that Didn't Already Have a Wife
 
