@@ -3,7 +3,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 ## Setup
 1. Go to https://www.mennonitedna.org/ImportGedcom
 
-## Create New
+## Create New Person
 1. Search for ID 1042154.
 1. Add New Individual.
 1. Bein Editing.
@@ -33,10 +33,10 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 1. Confirm that the original Person is added as a Child to the new Parent Family. (Click Parents button.)
 1. Confirm that the original Parent Family no longer includes the original Person as a child.
 
-## Add to Husband Family that Didn't Already Have a Wife
+## Add Wife to Husband Family (that Didn't Already Have a Wife)
 
-## Add to Husband Family, Replacing a Previous Wife
+## Add Wife to Husband Family (Replacing a Previous Wife)
 
-## Add to Wife Family that Didn't Already Have a Husband
+## Add Husband to Wife Family (that Didn't Already Have a Husband)
 
-## Add to Wife Family, Replacing a Previous Husband
+## Add Husband to Wife Family (Replacing a Previous Husband)
