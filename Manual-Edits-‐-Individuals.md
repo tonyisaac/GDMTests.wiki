@@ -36,7 +36,25 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 ## Add Wife to Husband Family (that Didn't Already Have a Wife)
 
 ## Add Wife to Husband Family (Replacing a Previous Wife)
+1. Search for a Person with a Wife.
+1. Begin Editing.
+1. Make a note of the current Wife Family.
+1. Click Wife.
+1. Select a new Wife Family.
+1. Save changes.
+1. Confirm all changes were saved.
+1. Confirm that the original Person is added as a Husband to the new Wife Family. (Click Wife button.)
+1. Confirm that the original Wife Family no longer includes the original Person as a Husband.
 
 ## Add Husband to Wife Family (that Didn't Already Have a Husband)
 
 ## Add Husband to Wife Family (Replacing a Previous Husband)
+1. Search for a Person with a Husband.
+1. Begin Editing.
+1. Make a note of the current Husband Family.
+1. Click Husband.
+1. Select a new Husband Family.
+1. Save changes.
+1. Confirm all changes were saved.
+1. Confirm that the original Person is added as a Wife to the new Husband Family. (Click Husband button.)
+1. Confirm that the original Husband Family no longer includes the original Person as a Wife.
