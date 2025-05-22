@@ -21,6 +21,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 1. Confirm all changes were saved.
 
 ## Add Person (with no parents) to Parent Family
+TBD
 
 ## Add Person (with parents) to New Parent Family
 1. Search for a person with parents.
@@ -34,6 +35,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 1. Confirm that the original Parent Family no longer includes the original Person as a child.
 
 ## Add Wife to Husband Family (that Didn't Already Have a Wife)
+TBD
 
 ## Add Wife to Husband Family (Replacing a Previous Wife)
 1. Search for a Person with a Wife.
@@ -47,6 +49,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 1. Confirm that the original Wife Family no longer includes the original Person as a Husband.
 
 ## Add Husband to Wife Family (that Didn't Already Have a Husband)
+TBD
 
 ## Add Husband to Wife Family (Replacing a Previous Husband)
 1. Search for a Person with a Husband.
