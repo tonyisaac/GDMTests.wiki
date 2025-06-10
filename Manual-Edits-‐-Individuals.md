@@ -29,6 +29,17 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 1. Confirm that the correct parent family was added
 1. Confirm that the parent family now includes the individual as a child
 
+## Add Person (with no parents) to NEW Parent Family
+1. Search for a person with no parents.
+1. Begin Editing.
+1. Click "Parents".
+1. Click "Add New Family". (A new empty family will appear, containing only one child: the original person.)
+1. Begin Editing.
+1. Select a husband and/or wife.
+1. Save changes.
+1. Confirm that the new family was added as parents to the child.
+1. Confirm that the parent family now includes the individual as a child.
+
 ## Add Person (with parents) to New Parent Family
 1. Search for a person with parents.
 1. Begin Editing.
