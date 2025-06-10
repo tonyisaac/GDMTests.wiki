@@ -18,10 +18,16 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 1. Change the name
 1. Change the birthplace and date
 1. Save changes
-1. Confirm all changes were saved.
+1. Confirm all changes were saved
 
 ## Add Person (with no parents) to Parent Family
-TBD
+1. Search for a person with no parents
+1. Begin Editing
+1. Click "Parents"
+1. Search for and select a parent family
+1. Save changes
+1. Confirm that the correct parent family was added
+1. Confirm that the parent family now includes the individual as a child
 
 ## Add Person (with parents) to New Parent Family
 1. Search for a person with parents.
