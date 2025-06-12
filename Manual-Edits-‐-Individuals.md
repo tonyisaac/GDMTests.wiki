@@ -76,7 +76,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 1. Search for a Person with a Wife.
 1. Begin Editing.
 1. Make a note of the current Wife Family.
-1. Click Wife.
+1. Click Wife Family.
 1. Select a new Wife Family.
 1. Save changes.
 1. Confirm all changes were saved.
@@ -96,7 +96,7 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 1. Search for a Person with a Husband.
 1. Begin Editing.
 1. Make a note of the current Husband Family.
-1. Click Husband.
+1. Click Husband Family.
 1. Select a new Husband Family.
 1. Save changes.
 1. Confirm all changes were saved.
