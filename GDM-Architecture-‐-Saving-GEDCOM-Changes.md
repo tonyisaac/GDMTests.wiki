@@ -1,8 +1,8 @@
 # Saving GEDCOM Changes
 
 ## Individual: Set Parent Family
-`GedcomSetParentFamily(@IndiElementId, @OldFamElementId, @NewFamElementId)`
-1. Remove child from old parent family. `GedcomRemoveElement(@OldFamElementId, 'CHIL', @IndiElementId)`
+1. Remove child from old parent family. `GedcomRemoveRelatedFamily @IndiElementId = @ElementId, @OldFamElementId = @RefElementId,
+          @FamRefType = 'FAMC', @FamMemberType='CHIL'`
 1. Set parent family reference (FAMC) in the individual record.
 1. Add individual as a child to the new parent family. `GedcomAddElement(@NewFamElementId, 'CHIL', @IndiElementId)`
 
