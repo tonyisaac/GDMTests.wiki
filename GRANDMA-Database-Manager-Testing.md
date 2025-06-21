@@ -10,3 +10,6 @@
 
 ## Merge a GEDCOM file
 (TBD)
+
+## Records Useful for Testing
+[Records with Specific Properties]{https://github.com/tonyisaac/GDMTests/wiki/Records-with-Specific-Properties}
