@@ -1,4 +1,4 @@
-Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
+Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki/GRANDMA-Database-Manager-Testing)
 
 ## Setup
 1. Go to https://www.mennonitedna.org/ImportGedcom
