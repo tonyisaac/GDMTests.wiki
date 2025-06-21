@@ -26,5 +26,18 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki#manual-edits)
 1. Confirm all changes were saved.
 
 ## Add New Child.
+1. Search for a family.
+1. Click Add Child.
+1. Search for a Child.
+1. Save changes.
+1. Confirm that the Child is added to the Family.
+1. Confirm that the Child's Individual record references the new Parent Family.
+1. If the Child was part of a different Family, confirm that the "Old" family no longer includes the Child.
 
 ## Change Spouse.
+1. Search for a family.
+1. Click Husband or Wife.
+1. Search for a new Husband or Wife.
+1. Save Changes.
+1. Confirm that the Husband or Wife record is shown for the Family.
+1. Confirm that the Individual now shows the new Spouse Family.
