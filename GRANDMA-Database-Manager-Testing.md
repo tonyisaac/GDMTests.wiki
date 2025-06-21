@@ -1,5 +1,3 @@
-# GRANDMA Database Manager Testing
-
 ## Manual Edits
 * [Edit Individuals](https://github.com/tonyisaac/GDMTests/wiki/Manual-Edits-‐-Individuals)
 * [Edit Families](https://github.com/tonyisaac/GDMTests/wiki/Manual-Edits-‐-Families)
