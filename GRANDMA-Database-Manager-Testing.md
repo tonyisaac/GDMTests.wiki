@@ -12,4 +12,4 @@
 (TBD)
 
 ## Records Useful for Testing
-[Records with Specific Properties]{https://github.com/tonyisaac/GDMTests/wiki/Records-with-Specific-Properties}
+[Records with Specific Properties](https://github.com/tonyisaac/GDMTests/wiki/Records-with-Specific-Properties)
