@@ -28,7 +28,7 @@ Source references cannot be attached to family references (parent, spouse) or in
     * contents level*
 
 # Repository References
-Repository references can only be attached to sources and source references.
+Repository references can only be attached to sources.
 * sort tag level* form-check reference
   * input form-check-input level*
   * originalrepo
