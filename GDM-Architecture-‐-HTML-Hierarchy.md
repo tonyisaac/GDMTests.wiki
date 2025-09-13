@@ -9,6 +9,7 @@
   * (source references)
 
 # Events / Attributes
+Attributes, like occupation, take the form of events, with date and place.
 * sort tag level* form-check
   * input form-check-input level*
   * contents level*
