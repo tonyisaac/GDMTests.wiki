@@ -2,7 +2,13 @@
 * ID="title" level1 tag
   * titlename
 
-# Notes
+# Notes / Names / Sex
+* sort tag level* form-check
+  * input form-check-input level*
+  * contents level*
+  * (source references)
+
+# Events / Attributes
 * sort tag level* form-check
   * input form-check-input level*
   * contents level*
@@ -30,3 +36,15 @@ Repository references can only be attached to sources and source references.
   * mergedrepo
     * button repo-btn gedcom-refbutton
     * contents level*
+
+# Family Members
+* sort tag level* form-check reference
+  * input form-check-input level*
+  * button individual-btn 
+  * contents level*
+
+# Family References (Parent, Spouse Families)
+* sort tag level* form-check reference
+  * input form-check-input level*
+  * button family-btn
+  * contents level*
