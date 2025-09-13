@@ -2,8 +2,15 @@
 * ID="title" level1 tag
   * titlename
 
+#Notes
+* sort tag level* form-check
+  * input form-check-input level*
+  * contents level*
+  * (source references)
+
 # Source References
-Source references can be attached to names, events, and notes.
+Source references can be attached to names, sex, events, attributes (events structure), facts, and notes.
+Source references cannot be attached to family references (parent, spouse) or individual references (husband, wife, child).
 * sort tag level* form-check reference
   * input form-check-input level*
   * originalsource
@@ -14,6 +21,7 @@ Source references can be attached to names, events, and notes.
     * contents level*
 
 # Repository References
+Repository references can only be attached to sources and source references.
 * sort tag level* form-check reference
   * input form-check-input level*
   * originalrepo
@@ -22,6 +30,3 @@ Source references can be attached to names, events, and notes.
   * mergedrepo
     * button repo-btn gedcom-refbutton
     * contents level*
-
-#Notes
-* sort tag level* form-check
