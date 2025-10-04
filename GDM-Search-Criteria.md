@@ -2,9 +2,10 @@
 
 ## Manual Edits
 
-| Record Type | Action | Auto-Populated Criteria | Purpose |
-| :------- | :------- | :------ | :------- |
-| Individual | Lookup by ID | ID, Name, Birth Year, Father, Mother, Spouse, Sex | Find potential duplicates |
+| Record Type | Action | Auto-Populated Criteria | Purpose | Notes |
+| :------- | :------- | :------ | :------- | :------- |
+| Individual | Lookup by ID | ID, Name, Birth Year, Father, Mother, Spouse, Sex | Find potential duplicates | Navigating to an individual that i already
+know exists and that i want to edit. Sometimes the ID field supercedes the other autofilled fields which is great, but sometimes it doesn't. |
 | Individual | Add Parent Family | | Find potential parent families already in the system |
 | Individual | Select Parent Family | Father, Mother, Marriage Year | Find potential parent families with similar names |
 | Individual | Add Spouse Family | | Find potential spouse families already in the system |
@@ -16,4 +17,4 @@
 | Family | Select Child | Name, Birth Year | Find potential children with similar names |
 | Source | Lookup by ID | ID, Title, Author | Find potential duplicates |
 | Repository | Lookup by ID | ID, Name, Address, Email | Find potential duplicates |
-| Place | Lookup | ID, Name, Latitude, Longitude | Find potential duplicates |
+| Place | Lookup | ID, Name, Latitude, Longitude | Find potential duplicates 
