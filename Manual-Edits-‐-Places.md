@@ -1,6 +1,6 @@
 Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki/GRANDMA-Database-Manager-Testing)
 
-## Setup
+## Setup ## EDITING PLACES IS NOT DONE YET
 1. Go to https://www.mennonitedna.org/ImportGedcom
 1. Select Places from the dropdown menu.
 
