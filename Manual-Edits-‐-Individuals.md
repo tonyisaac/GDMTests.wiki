@@ -1,33 +1,32 @@
 Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki/GRANDMA-Database-Manager-Testing)
 
 ## Setup
-1. Go to https://www.mennonitedna.org/ImportGedcom
+1. Go to https://mennonitedna.org/GedcomManager
 
 ## Create New Person
-1. Search for ID 1042154.
-1. Add New Individual.
-1. Bein Editing.
+1. Click "New Individual".
 1. Enter Name, Sex, Birth info.
-1. Save changes.
-1. Confirm all fields were saved.
-1. Confirm that new GM number was created as a User Ref.
+1. With each change, confirm that the status bar shows that the field was saved.
+1. Refresh the page (F5).
+1. Type the new Individual # and click Lookup.
+1. Confirm that the data was saved.
 
 ## Edit Existing Person
-1. Search for a person
-1. Begin Editing
+1. Type an Individual # (GRANDMA #) and click Lookup.
 1. Change the name
 1. Change the birthplace and date
-1. Save changes
-1. Confirm all changes were saved
+1. With each change, confirm that the status bar shows that the field was saved.
+1. Refresh the page (F5).
+1. Type the Individual # and click lookup.
+1. Confirm that the data was saved.
 
 ## Add Person (with no parents) to Parent Family
-1. Search for a person with no parents
-1. Begin Editing
-1. Click "Parents"
-1. Search for and select a parent family
-1. Save changes
-1. Confirm that the correct parent family was added
-1. Confirm that the parent family now includes the individual as a child
+1. Find an Individual # with no parents. (You can use the list at https://github.com/tonyisaac/GDMTests/wiki/Records-with-Specific-Properties)
+1. Click "+Parent Family".
+1. Enter a Family #. (You can use the list at https://github.com/tonyisaac/GDMTests/wiki/Records-with-Specific-Properties)
+1. Click "Add Parent Family".
+1. Confirm that the correct parent family was added to the Individual display.
+1. Confirm that the parent family now includes the individual as a child.
 
 ## Add Person (with no parents) to New Parent Family
 1. Search for a person with no parents.
