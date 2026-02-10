@@ -1,35 +1,19 @@
 Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki/GRANDMA-Database-Manager-Testing)
 
 ## Setup
-1. Go to https://www.mennonitedna.org/ImportGedcom
-1. Select Sources from the dropdown menu.
+1. Go to https://localhost:44340/GedcomManager
 
 ## Create New
-1. Search for any source.
-1. Add New Source.
-1. Bein Editing.
-1. Enter Title, Author, Abbreviation, Publication, Note.
-1. Save changes.
+1. Click the dropdown next to "New Individual" and select "New Source".
+1. Enter Name, Abbreviation, and other data.
+1. Confirm the new Source has a Source # at the top of the page.
+1. Refresh the page (F5).
+1. Enter the letter 'S' followed by the new Source # and click "Lookup".
 1. Confirm all fields were saved.
 
 ## Edit Existing
-1. Search for a source.
-1. Change the Title and Author
-1. Save changes
+1. Enter the letter 'S' followed by a Source # and click "Lookup".
+1. Change the Name and Abbreviation.
+1. Refresh the page (F5).
+1. Enter the letter 'S' followed by the Source # and click "Lookup".
 1. Confirm all changes were saved.
-
-## Updating a Source on an Individual or Family
-1. Search for an Individual or Family.
-1. Begin Editing.
-1. Click a Source button.
-1. Search for a replacement Source.
-1. Save changes.
-1. Confirm that the new Source was saved.
-
-## Adding a Source to an Individual or Family
-1. Search for an Individual or Family.
-1. Begin Editing.
-1. Click Add Source.
-1. Search for a replacement Source.
-1. Save changes.
-1. Confirm that the new Source was saved.
