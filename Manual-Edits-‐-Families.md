@@ -46,3 +46,10 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki/GRANDMA-Database-
 1. Enter the Person's Individual # (GRANDMA #) at the top of the page, and click "Lookup".
 1. Confirm that the Person's Spouse Family is the same family from Step 1.
 1. If the Person was part of a different Family, confirm that the "Old" family no longer includes the Person.
+
+## Remove a Spouse
+1. Enter the letter 'F' followed by a Family # and click "Lookup". (You can use the list at https://github.com/tonyisaac/GDMTests/wiki/Records-with-Specific-Properties)
+1. Click the trash can icon next to "Husband" or "Wife".
+1. Confirm that the Person is removed from the Family.
+1. Enter the Person's Individual # (GRANDMA #) at the top of the page, and click "Lookup".
+1. Confirm that the Person no longer shows the Spouse Family or Children of the Family that they were removed from.
