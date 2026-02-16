@@ -53,3 +53,11 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki/GRANDMA-Database-
 1. Confirm that the Person is removed from the Family.
 1. Enter the Person's Individual # (GRANDMA #) at the top of the page, and click "Lookup".
 1. Confirm that the Person no longer shows the Spouse Family or Children of the Family that they were removed from.
+
+## Remove a Child
+1. Enter the letter 'F' followed by a Family # and click "Lookup". (You can use the list at https://github.com/tonyisaac/GDMTests/wiki/Records-with-Specific-Properties)
+1. Alternatively, you can look up an individual and update a parent or spouse family from that view.
+1. Click the trash can icon next to a Child.
+1. Confirm that the Child is removed from the Family.
+1. Enter the Child's Individual # (GRANDMA #) at the top of the page, and click "Lookup".
+1. Confirm that the Child no longer shows the Parent Family that they were removed from.
