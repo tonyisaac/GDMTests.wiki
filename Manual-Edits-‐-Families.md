@@ -21,7 +21,6 @@ Back to [GDM Tests](https://github.com/tonyisaac/GDMTests/wiki/GRANDMA-Database-
 1. Refresh the page (F5).
 1. Enter the letter 'F' followed by the new Family # and click "Lookup".
 1. Confirm all fields were saved.
-1. Confirm that new GM number was created as a User Ref.
 
 ## Change an Existing Family
 1. Enter the letter 'F' followed by a Family # and click "Lookup". (You can use the list at https://github.com/tonyisaac/GDMTests/wiki/Records-with-Specific-Properties)
