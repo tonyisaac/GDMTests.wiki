@@ -1,4 +1,4 @@
-# Estimated Birth Dates
+### Estimated Birth Dates
 
 For Individuals with no birth dates:
 1. Next younger sibling: birth date - 1 year
