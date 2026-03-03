@@ -8,3 +8,10 @@ For Individuals with no birth dates:
 1. Spouse: birth date + 0
 1. Child: birth date - 30 years
 1. Individual: death date - 70 years
+
+### Estimated Marriage Dates
+For Families with no marriage dates:
+1. First child birth date - 1 year
+1. Second child birth date - 2 years
+1. Previous spouse death or divorce date + 1 year
+1. Younger spouse birth date + 25 years
