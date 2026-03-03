@@ -12,6 +12,6 @@ For Individuals with no birth dates:
 ### Estimated Marriage Dates
 For Families with no marriage dates:
 1. First child birth date - 1 year
-1. Second child birth date - 2 years
+1. Second child birth date - 2 years (etc. for each child)
 1. Previous spouse death or divorce date + 1 year
 1. Younger spouse birth date + 25 years
