@@ -1,0 +1,1 @@
+If you want to explicitly designate a search term as a surname, you can enclose it in //. The search will work with or without the slashes, but adding slashes will make a person score higher in the match quality, if the name is a surname. 
