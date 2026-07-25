@@ -38,3 +38,10 @@ All external and local dependencies. Covers:
 - Local sibling project references (DNACompare, GedcomUtil, LuceneSearch, TriangulatedGroups)
 - Frontend npm packages (Vue 3, Webpack 5, Axios, Babel, TypeScript)
 - Dependency relationship diagram
+
+### [GEDCOM Import Modifications](Gedcom-Import-Modifications)
+Outline of all transformations `ImportGedcom` applies while loading GEDCOM data. Covers:
+- input normalization
+- person/family event normalization
+- place reference enrichment
+- estimated birth/marriage metadata and logging
